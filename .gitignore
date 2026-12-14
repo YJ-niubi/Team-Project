@@ -1,0 +1,12 @@
+# IDE 个人配置（各人机器不同，不共享）
+.idea/
+.vscode/
+*.iml
+
+# 系统自动生成文件
+.DS_Store
+Thumbs.db
+
+# 本地编译输出
+out/
+*.class

@@ -1,0 +1,16 @@
+# 配置样例（提交到仓库，不含真实密码）
+# 复制本文件为 application.yml 后填写自己的 MySQL 密码再启动
+# application.yml 已被 .gitignore 忽略，绝不提交
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/project?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai
+    username: root
+    password: "填写你本地的 MySQL 密码"   # TODO 各成员自行填写
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+mybatis-plus:
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl   # 开发期打印 SQL
